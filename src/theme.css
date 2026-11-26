@@ -1,0 +1,150 @@
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --blue: #86a0ff;
+  --line: #354254;
+  --muted: #a7b3c4;
+  background: #111923;
+  color: #e6edf6;
+}
+
+:root[data-theme="dark"] body {
+  background: #111923;
+  color: #e6edf6;
+}
+
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .auth-card {
+  background: #1b2634;
+  border-color: #354254;
+  box-shadow: none;
+  color: #e6edf6;
+}
+
+:root[data-theme="dark"] .panel-head,
+:root[data-theme="dark"] .toolbar,
+:root[data-theme="dark"] .canvas-foot,
+:root[data-theme="dark"] .saved-row,
+:root[data-theme="dark"] .hop,
+:root[data-theme="dark"] .guide-grid article {
+  border-color: #354254;
+}
+
+:root[data-theme="dark"] .panel-head b,
+:root[data-theme="dark"] .panel-head small,
+:root[data-theme="dark"] .intro p,
+:root[data-theme="dark"] .user-chip,
+:root[data-theme="dark"] .muted,
+:root[data-theme="dark"] .learning p,
+:root[data-theme="dark"] .hop p,
+:root[data-theme="dark"] .saved-row small,
+:root[data-theme="dark"] .guide-grid article p,
+:root[data-theme="dark"] .auth-card > p,
+:root[data-theme="dark"] .auth-note {
+  color: #a7b3c4;
+}
+
+:root[data-theme="dark"] .iconbtn,
+:root[data-theme="dark"] .toolbtn,
+:root[data-theme="dark"] .quiet,
+:root[data-theme="dark"] .sendpanel select,
+:root[data-theme="dark"] .inspector input,
+:root[data-theme="dark"] .auth-card input,
+:root[data-theme="dark"] .search {
+  background: #202c3b;
+  border-color: #435166;
+  color: #e6edf6;
+}
+
+:root[data-theme="dark"] .toolbtn:hover,
+:root[data-theme="dark"] .toolbtn.chosen {
+  background: #2b3a50;
+  border-color: #7089dc;
+  color: #f3f6ff;
+}
+
+:root[data-theme="dark"] .network-canvas {
+  background-color: #151f2c;
+  background-image: radial-gradient(#344154 1px, transparent 1px);
+}
+
+:root[data-theme="dark"] .node {
+  background: #202c3b;
+  border-color: #435166;
+  color: #e6edf6;
+}
+
+:root[data-theme="dark"] .node small,
+:root[data-theme="dark"] .learning b,
+:root[data-theme="dark"] .saved-row b,
+:root[data-theme="dark"] .guide-grid article b,
+:root[data-theme="dark"] .hop b {
+  color: #d7e0ed;
+}
+
+:root[data-theme="dark"] .hop > span,
+:root[data-theme="dark"] .guide-grid article > span {
+  background: #293852;
+  color: #a9bcff;
+}
+
+:root[data-theme="dark"] .trace-result.ok {
+  background: #15362f;
+  color: #78d7b6;
+}
+
+:root[data-theme="dark"] .trace-result.bad {
+  background: #402927;
+  color: #ffaaa4;
+}
+
+:root[data-theme="dark"] .auth-wrap {
+  background: radial-gradient(circle at 20% 10%, #1e2b43, transparent 38%), #111923;
+}
+
+:root[data-theme="dark"] .danger {
+  background: #402927;
+  color: #ffaaa4;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  color: #59677c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.theme-toggle span:first-child {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.theme-toggle:hover {
+  border-color: var(--blue);
+}
+
+.theme-toggle.floating {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 5;
+}
+
+:root[data-theme="dark"] .theme-toggle {
+  background: #202c3b;
+  border-color: #435166;
+  color: #e6edf6;
+}
+
+@media (max-width: 480px) {
+  .theme-toggle.floating {
+    top: 10px;
+    right: 10px;
+  }
+}
